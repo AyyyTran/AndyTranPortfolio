@@ -12,7 +12,7 @@ const Footer = () => {
             <a
               className="px-2"
               href="https://www.linkedin.com/in/ayyytran/"
-              target="_blank"
+              target="_blank" rel="noopener noreferrer"
             >
               <img
                 className="w-5 h-5 fill-white"
@@ -20,7 +20,7 @@ const Footer = () => {
                 alt="LinkedIn"
               />
             </a>
-            <a href="https://github.com/AyyyTran" target="_blank">
+            <a href="https://github.com/AyyyTran" target="_blank" rel="noopener noreferrer">
               <img className="w-5 h-5 fill-white" src={Github} alt="GitHub" />
             </a>
           </div>

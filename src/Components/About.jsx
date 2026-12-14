@@ -1,6 +1,6 @@
 import React from 'react';
 import Me from '../Images/me.png';
-import Fade from 'react-reveal/Fade';
+import Reveal from './Reveal';
 
 const About = () => {
   return (
@@ -12,13 +12,13 @@ const About = () => {
         About Me!
       </div>
       <div className="flex flex-col text-center items-center max-w-[1240px] mx-auto md:text-left md:grid md:grid-cols-2 ">
-        <Fade left>
+        <Reveal from="left">
           <img
             src={Me}
             alt="Me"
             className="w-64 md:w-96 mx-auto my-4 rounded-xl"
           />
-        </Fade>
+        </Reveal>
         <div className="flex flex-col text-start bg-card p-4 rounded-lg pl-8">
           <p className="text-lg text-primary font-bold py-2 md:text-xl">
             BCIT Student in Network Security, Bachelor of Applied Science

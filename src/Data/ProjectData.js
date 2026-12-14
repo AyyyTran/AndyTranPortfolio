@@ -71,4 +71,14 @@ export const ProjectData6 = {
   tech: 'Tech Stack: Next.js, FastAPI, Python, SQLAlchemy, TailwindCSS, ShadCN, Zod, Groq API, Testing: Jest, Playwright, Pytest',
 };
 
+// Projects shown on the site, in display order.
+// To add/remove a project, edit this list. (ProjectData6 / Quizard is left out until it has a real image + demo link.)
+export const projects = [
+  ProjectData,
+  ProjectData2,
+  ProjectData3,
+  ProjectData4,
+  ProjectData5,
+];
+
 export default ProjectData;

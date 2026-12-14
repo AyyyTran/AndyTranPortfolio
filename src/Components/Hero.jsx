@@ -53,7 +53,7 @@ const Hero = () => {
             <img className="w-5 h-5 fill-white" src={Github} alt="GitHub" />
           </a>
           <button className="ml-10 bg-primary text-text-base font-bold py-2 px-4 rounded-full hover:bg-text-base hover:text-secondary">
-            <a href={AndyTranCV} download="AndyTranCV">
+            <a href={AndyTranCV} download="AndyTran-Resume.pdf">
               Download CV
             </a>
           </button>

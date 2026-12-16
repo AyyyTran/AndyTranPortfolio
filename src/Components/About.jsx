@@ -33,7 +33,7 @@ const About = () => {
             Most recently, I completed a co-op at Entax as a Technology Analyst. During that time, I built automation tools that cut down manual data entry and prototyped platform upgrades. Before that, I built and shipped websites for clients and contributed to .NET applications in team settings.
           </p>
           <p className="tracking-wide text-md pt-4">
-            I have a strong foundation in web development, databases, APIs, cloud platforms, and testing, and I enjoy every stage of building software, from talking with clients to deploying the finished product. Lately, my curiosity has been pulling me toward cryptography.
+            I have a strong foundation in web development, databases, APIs, cloud platforms, and testing, and I enjoy building projects end to end. Lately, my curiosity has been pulling me toward cryptography.
           </p>
           <p className="tracking-wide text-md pt-4">
             I’m now looking for a full-time role where I can keep learning and growing. Let’s connect!
